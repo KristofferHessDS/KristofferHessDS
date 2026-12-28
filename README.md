@@ -1,18 +1,33 @@
-### Hi there 👋
+# Hi, I'm Kristoffer Hess 👋
 
-I'm Kristoffer Hess
+**Operations Data Scientist | AI & Machine Learning | Data Engineering | Responsible AI**
 
-<!--
-**KristofferHessDS/KristofferHessDS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
-<!-- Here are some ideas to get you started: -->
-- 🔭 I’m currently working on building my GitHub profile with data science projects, including an image classification machine learning project 🖼️🤖 but thats still in early stages.
-- 😄 Pronouns: He/him.
-- ⚡ Fun fact: I enjoy karaoke with friends when not coding.
-- 🎓 I hold a Bachelor's degree in Mathematics with a focus on Applied and Computational Mathematics 🔢💻.
-- 💼 Check out my professional experience and connect with me on [LinkedIn](https://www.linkedin.com/in/kristofferhess/).
-<!-- - 🌱 I’m currently learning ... -->
-<!-- - 👯 I’m looking to collaborate on ... -->
-<!-- - 🤔 I’m looking for help with ... -->
-<!-- - 💬 Ask me about ... -->
-<!-- - 📫 How to reach me: ... -->
+I started my career in web and enterprise application development and moved into data science. Today, I'm interested in building analytical systems that turn complex data into useful, defensible decisions, bringing together statistical reasoning, software engineering, and responsible AI.
+
+## Areas of focus
+
+- **Data science & machine learning:** applied statistics, predictive modeling, model evaluation, and decision support
+- **Data engineering & analytics:** Python, pandas, SQL/T-SQL, relational databases, data quality, and reusable reporting workflows
+- **Business intelligence:** Power BI, DAX, Qlik Sense, semantic models, and data visualization
+- **Software & cloud:** C#/.NET, Python, SQL Server, AWS, and AI-enabled database development
+- **Responsible AI & cybersecurity:** governance, risk management, evaluation, and secure AI adoption
+
+## Education
+
+- **M.S. Computer Science**, Artificial Intelligence and Machine Learning, Western Governors University (2026)
+- **B.S. Mathematics**, Applied and Computational Mathematics, Oregon State University (2016, summa cum laude)
+
+## Selected professional certifications
+
+| Focus | Credentials |
+| --- | --- |
+| AI & machine learning | AWS Machine Learning – Specialty, AWS Machine Learning Engineer – Associate, AWS AI Practitioner, AWS AI Business Strategist, Microsoft AI Transformation Leader (AB-731) |
+| Data & development | AWS Data Engineer – Associate, AWS Developer – Associate, Microsoft SQL AI Developer Associate (DP-800), Microsoft Power BI Data Analyst Associate (PL-300) |
+| Cloud & security | AWS Cloud Practitioner, CompTIA Security+, CompTIA CySA+, ISC2 Certified in Cybersecurity (CC) |
+| Knowledge management | KM Institute Certified Knowledge Manager (CKM) |
+
+[View my Credly credentials](https://www.credly.com/users/kristofferhess) · [Microsoft Learn profile](https://learn.microsoft.com/en-us/users/kristofferhess-0180/) · [Connect on LinkedIn](https://www.linkedin.com/in/kristofferhess/)
+
+## Beyond the keyboard
+
+I enjoy continuing to learn, exploring creative technology, and karaoke with friends. This GitHub is my personal space for learning and portfolio projects.
