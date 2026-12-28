@@ -21,9 +21,9 @@ I started my career in web and enterprise application development and moved into
 
 | Focus | Credentials |
 | --- | --- |
-| AI & machine learning | AWS Machine Learning – Specialty, AWS Machine Learning Engineer – Associate, AWS AI Practitioner, AWS AI Business Strategist, Microsoft AI Transformation Leader (AB-731) |
-| Data & development | AWS Data Engineer – Associate, AWS Developer – Associate, Microsoft SQL AI Developer Associate (DP-800), Microsoft Power BI Data Analyst Associate (PL-300) |
-| Cloud & security | AWS Cloud Practitioner, CompTIA Security+, CompTIA CySA+, ISC2 Certified in Cybersecurity (CC) |
+| AI & machine learning | AWS Machine Learning – Specialty (MLS-C01), AWS Machine Learning Engineer – Associate (MLA-C01), AWS AI Practitioner (AIF-C01), AWS AI Business Strategist (AIB-C01), Microsoft AI Transformation Leader (AB-731) |
+| Data & development | AWS Data Engineer – Associate (DEA-C01), AWS Developer – Associate (DVA-C03), Microsoft SQL AI Developer Associate (DP-800), Microsoft Power BI Data Analyst Associate (PL-300) |
+| Cloud & security | AWS Cloud Practitioner (CLF-C02), CompTIA Security+, CompTIA Cybersecurity Analyst+, ISC2 Certified in Cybersecurity (CC) |
 | Knowledge management | KM Institute Certified Knowledge Manager (CKM) |
 
 [View my Credly credentials](https://www.credly.com/users/kristofferhess) · [Microsoft Learn profile](https://learn.microsoft.com/en-us/users/kristofferhess-0180/) · [Connect on LinkedIn](https://www.linkedin.com/in/kristofferhess/)
